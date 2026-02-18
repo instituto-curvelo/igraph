@@ -148,6 +148,7 @@ add_library(
   centrality/eigenvector.c
   centrality/hub_authority.c
   centrality/pagerank.c
+  centrality/svd_incidence.c
   centrality/truss.cpp
   centrality/prpack.cpp
 

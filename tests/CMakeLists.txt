@@ -358,6 +358,7 @@ add_legacy_tests(
   igraph_rooted_product
   igraph_simple_cycles
   igraph_similarity
+  igraph_svd_incidence_centrality
   igraph_transitive_closure
   igraph_transitivity_avglocal_undirected
   igraph_transitivity_barrat

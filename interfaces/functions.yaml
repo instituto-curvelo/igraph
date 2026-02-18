@@ -924,6 +924,18 @@ igraph_hub_and_authority_scores:
         INOUT ARPACK_OPTIONS options=ARPACK_DEFAULTS
     DEPS: weights ON graph, hub_vector ON graph, authority_vector ON graph
 
+igraph_svd_incidence_centrality:
+    PARAMS: |-
+        GRAPH graph, OPTIONAL OUT ALL_VERTEX_QTY vertex_centrality,
+        OPTIONAL OUT VECTOR edge_centrality,
+        OPTIONAL OUT ALL_VERTEX_QTY hub_scores,
+        OPTIONAL OUT ALL_VERTEX_QTY authority_scores,
+        OPTIONAL EDGE_WEIGHTS weights, REAL alpha=0.5
+    DEPS: |-
+        weights ON graph, vertex_centrality ON graph,
+        edge_centrality ON graph, hub_scores ON graph,
+        authority_scores ON graph
+
 igraph_unfold_tree:
     PARAMS: |-
         GRAPH graph, OUT GRAPH tree, NEIMODE mode=ALL, VECTOR_INT roots,

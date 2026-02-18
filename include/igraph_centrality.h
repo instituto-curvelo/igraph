@@ -202,6 +202,15 @@ IGRAPH_EXPORT igraph_error_t igraph_centralization_eigenvector_centrality_tmax(c
                                                                                igraph_neimode_t mode,
                                                                                igraph_real_t *res);
 
+IGRAPH_EXPORT igraph_error_t igraph_svd_incidence_centrality(
+        const igraph_t *graph,
+        igraph_vector_t *vertex_centrality,
+        igraph_vector_t *edge_centrality,
+        igraph_vector_t *hub_scores,
+        igraph_vector_t *authority_scores,
+        const igraph_vector_t *weights,
+        igraph_real_t alpha);
+
 IGRAPH_END_C_DECLS
 
 #endif

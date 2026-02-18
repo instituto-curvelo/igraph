@@ -1,0 +1,36 @@
+Null graph (0 vertices):
+vc: ( )
+ec: ( )
+
+Singleton graph (1 vertex):
+vc: ( 0 )
+ec: ( )
+
+Undirected path (0-1-2):
+vc: ( 0.555556 0.222222 0.555556 )
+ec: ( 0.666667 0.666667 )
+
+Undirected 4-cycle:
+vc: ( 0.3125 0.3125 0.3125 0.3125 )
+ec: ( 0.3125 0.3125 0.3125 0.3125 )
+
+Directed star, hub/auth alpha=0:
+hub:  ( 1 0 0 0 )
+auth: ( 0 1 1 1 )
+
+Weighted undirected path (0-1-2), weights=[2,3]:
+vc: ( 0.123457 0.0401235 0.0771605 )
+ec: ( 0.166667 0.0740741 )
+
+Directed star, alpha=0.5:
+hub:  ( 1 0.282051 0.282051 0.282051 )
+auth: ( 0.130435 1 1 1 )
+Directed star, alpha=1:
+hub:  ( 0.272727 1 1 1 )
+auth: ( 0.272727 1 1 1 )
+
+NULL output parameters:
+OK
+
+Invalid alpha:
+Hub/authority on undirected graph:
